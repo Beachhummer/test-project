@@ -1,0 +1,28 @@
+# Laravel-specific folders
+/vendor
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+
+# Environment and configuration files
+.env
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+/.vagrant
+
+# IDE and OS-specific files
+/.idea
+.vscode/
+.DS_Store      # macOS
+Thumbs.db      # Windows
+
+# Log and cache files
+*.log
+storage/logs/*.log
+
+# Temporary and backup files
+*.swp
+*.bak
+*.tmp
