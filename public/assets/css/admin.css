@@ -1,0 +1,12 @@
+input,
+select,
+span,
+.rounded,
+.card,
+.card-header,
+.btn,
+.form-control,
+.input-group-text,
+.modal-content {
+    border-radius: 0 !important;
+}

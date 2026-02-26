@@ -1,0 +1,31 @@
+.text-yellow {
+    color: var(--accent-color);
+}
+.colored-input {
+    border: 1px solid var(--accent-color); /* Change color here */
+    outline: 7px solid var(--accent-color);
+    border-radius: 1px 0 0 1px !important;
+    padding: 8px;
+    border-radius: 6px; /* Optional rounded corners */
+    max-width: 200px;
+}
+#booking:hover input.colored-input {
+    outline: 7px solid var(--default-color);
+    border: 1px solid var(--default-color);
+    transition: all 0.3s ease !important;
+}
+
+#booking:hover input[type="submit"] {
+    background-color: var(--default-color);
+    color: var(--accent-color);
+    transition: all 0.3s ease !important;
+}
+
+#booking:hover input.colored-input,
+#booking:hover input[type="submit"] {
+    transition:
+        border 0.3s ease,
+        outline 0.3s ease,
+        background-color 0.3s ease,
+        color 0.3s ease;
+}

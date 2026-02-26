@@ -6,11 +6,12 @@
 ])
 
 <li class="nav-item">
-  <a href="{{ $href }}" class="nav-link">
-    <i class="{{ $icon }}"></i>
-    <p>
-      {{ $title }}
-      {{ $badge ? '<span class="right badge badge-danger">New</span>' : '' }}
-    </p>
-  </a>
+    <a href="{{ $href }}"
+       class="nav-link">
+        <i class="{{ $icon }}"></i>
+        <p>
+            {{ $title }}
+            {{ $badge ? '<span class="right badge badge-danger">New</span>' : '' }}
+        </p>
+    </a>
 </li>
